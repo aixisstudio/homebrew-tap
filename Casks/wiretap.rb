@@ -8,8 +8,8 @@ cask "wiretap" do
   #     a supprimé --no-quarantine, donc ce cask retire lui-même l'attribut de
   #     quarantaine en postflight — installer depuis ce tap est un
   #     consentement explicite de l'utilisateur.
-  version "1.0.8"
-  sha256 "dbd9fb61c2f85438194b8a873a8f19a1b161bf980ddba015dc3a73bed0bd6f92"
+  version "1.9.0"
+  sha256 "f4b26c416fa93ba3dc391880f2896d1560acd7235a3431e4f52e8f248aba9452"
 
   url "https://github.com/aixisstudio/Wiretap/releases/download/v#{version}/Wiretap-macos-arm64.zip"
   name "Wiretap"
