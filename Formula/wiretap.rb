@@ -3,8 +3,8 @@
 class Wiretap < Formula
   desc "Local-first application firewall and network observer"
   homepage "https://github.com/aixisstudio/Wiretap"
-  url "https://github.com/aixisstudio/Wiretap/archive/refs/tags/v1.9.0.tar.gz"
-  sha256 "da09e38d63a297cd1dc49a6ba43a4c8ededd6245428b1b8407a5cd4734c3bca5"
+  url "https://github.com/aixisstudio/Wiretap/archive/refs/tags/v1.10.0.tar.gz"
+  sha256 "6f40020b5110789f8ef23f897363ef0eb014d5a98b36953cf97217822843fb06"
   license "AGPL-3.0-or-later"
   head "https://github.com/aixisstudio/Wiretap.git", branch: "main"
 
